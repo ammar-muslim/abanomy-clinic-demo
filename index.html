@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className += ' js';</script>
+<title>مجمع الدكتور أحمد ابانمي الطبي | الرياض – حي النزهة</title>
+<meta name="description" content="مجمع الدكتور أحمد ابانمي الطبي بالرياض، حي النزهة مخرج ٩. عيون وأسنان وجلدية وتجميل وليزر وأنف وأذن وحنجرة وأطفال وباطنة وطب عام وطوارئ ومختبر، مع حجز المواعيد على واتساب.">
+<meta property="og:title" content="مجمع الدكتور أحمد ابانمي الطبي">
+<meta property="og:description" content="عيون · أسنان · جلدية · ليزر · أنف وأذن وحنجرة · أطفال · باطنة · طب عام وطوارئ · مختبر.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --petrol:#0e4b52;
+    --petrol-2:#093a40;
+    --mint:#dfeae6;
+    --mint-2:#eff5f2;
+    --sand:#f8f4ee;
+    --ink:#12211f;
+    --accent:#2f8f7f;
+    --line:rgba(14,75,82,.14);
+    --max:1160px;
+    --r:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--sand);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Almarai',sans-serif;font-weight:800;line-height:1.35;margin:0}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin-inline:auto;padding-inline:22px}
+  .tag{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--petrol);
+    font-size:.8rem;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:999px;
+    font-weight:700;font-size:.95rem;transition:.18s;border:1px solid transparent;cursor:pointer}
+  .btn-main{background:var(--petrol);color:#fff}
+  .btn-main:hover{background:var(--petrol-2);transform:translateY(-1px)}
+  .btn-wa{background:#1f7a4d;color:#fff}
+  .btn-wa:hover{background:#186741}
+  .btn-line{border-color:var(--line);color:var(--petrol);background:#fff}
+  .btn-line:hover{border-color:var(--petrol)}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(248,244,238,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand-ico{width:42px;height:42px;border-radius:12px;background:var(--petrol);color:#fff;display:grid;place-items:center;flex:0 0 auto}
+  .brand b{display:block;font-family:'Almarai';font-size:1.02rem;line-height:1.25}
+  .brand span{font-size:.72rem;color:rgba(18,33,31,.6)}
+  .menu{display:flex;gap:22px;font-size:.92rem;color:rgba(18,33,31,.76);font-weight:500}
+  .menu a:hover{color:var(--petrol)}
+  .nav-act{display:flex;align-items:center;gap:10px}
+  .nav-act .btn{padding:11px 20px;font-size:.88rem}
+  .burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .burger i{display:block;width:17px;height:1.6px;background:var(--petrol);margin:4px auto}
+  .drawer{display:none;background:var(--sand);border-top:1px solid var(--line)}
+  .drawer.open{display:block}
+  .drawer a{display:block;padding:13px 22px;border-bottom:1px solid var(--line);font-weight:500}
+
+  .hero{position:relative;overflow:hidden;background:
+    radial-gradient(900px 420px at 90% 0%, rgba(47,143,127,.14), transparent 62%),
+    linear-gradient(180deg,#f2f7f4,var(--sand) 72%)}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center;padding-block:clamp(40px,6vw,84px)}
+  .hero h1{font-size:clamp(1.9rem,4.1vw,3.2rem);letter-spacing:-.01em}
+  .hero p.lead{margin-top:16px;font-size:clamp(.98rem,1.5vw,1.1rem);color:rgba(18,33,31,.72);max-width:48ch}
+  .hero-act{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero-note{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:.86rem;color:rgba(18,33,31,.62)}
+  .hero-note span{display:flex;align-items:center;gap:7px}
+  .hero-note svg{color:var(--accent)}
+  .hero-media{position:relative}
+  .hero-media img{border-radius:calc(var(--r) + 8px);width:100%;aspect-ratio:1/.92;object-fit:cover;box-shadow:0 26px 60px -30px rgba(9,58,64,.6)}
+  .hero-card{position:absolute;inset-inline-start:-16px;bottom:-18px;background:#fff;border-radius:var(--r);
+    padding:16px 18px;box-shadow:0 22px 44px -26px rgba(9,58,64,.5);max-width:230px;border:1px solid var(--line)}
+  .hero-card b{display:block;font-family:'Almarai';font-size:.98rem;margin-bottom:2px}
+  .hero-card span{font-size:.8rem;color:rgba(18,33,31,.6);line-height:1.6}
+
+  .strip{background:var(--petrol);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip div{padding:22px;border-inline-start:1px solid rgba(255,255,255,.14)}
+  .strip div:first-child{border-inline-start:0}
+  .strip b{display:block;font-family:'Almarai';font-size:1rem;margin-bottom:2px}
+  .strip span{font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.6}
+
+  section{padding-block:clamp(52px,6.5vw,92px)}
+  .head{max-width:60ch;margin-bottom:clamp(26px,3.5vw,44px)}
+  .head h2{font-size:clamp(1.55rem,3.1vw,2.3rem)}
+  .head p{color:rgba(18,33,31,.68);margin-top:12px}
+
+  .specs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .spec{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;transition:.2s}
+  .spec:hover{transform:translateY(-3px);box-shadow:0 20px 40px -28px rgba(9,58,64,.5);border-color:rgba(14,75,82,.25)}
+  .spec .ico{width:44px;height:44px;border-radius:12px;background:var(--mint-2);color:var(--petrol);
+    display:grid;place-items:center;margin-bottom:14px}
+  .spec h3{font-size:1.05rem;margin-bottom:6px}
+  .spec p{font-size:.88rem;color:rgba(18,33,31,.64)}
+
+  .why{background:#fff;border-block:1px solid var(--line)}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .why-list{display:grid;gap:18px;margin-top:8px}
+  .why-item{display:flex;gap:14px;align-items:flex-start}
+  .why-item .n{width:30px;height:30px;border-radius:50%;background:var(--petrol);color:#fff;
+    display:grid;place-items:center;font-family:'Almarai';font-size:.85rem;flex:0 0 auto}
+  .why-item b{display:block;font-family:'Almarai';font-size:.98rem;margin-bottom:2px}
+  .why-item span{font-size:.9rem;color:rgba(18,33,31,.66)}
+  .why-media img{border-radius:calc(var(--r) + 6px);aspect-ratio:1/1;object-fit:cover;width:100%}
+
+  .book{background:linear-gradient(180deg,var(--mint-2),var(--sand))}
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .card{background:#fff;border:1px solid var(--line);border-radius:calc(var(--r) + 4px);padding:clamp(24px,3.4vw,36px)}
+  .card h3{font-size:1.2rem;margin-bottom:6px}
+  .card p{font-size:.92rem;color:rgba(18,33,31,.66)}
+  .ways{display:grid;gap:12px;margin-top:20px}
+  .way{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px;transition:.18s}
+  .way:hover{border-color:var(--petrol);background:var(--mint-2)}
+  .way .ico{width:38px;height:38px;border-radius:10px;background:var(--mint);color:var(--petrol);display:grid;place-items:center;flex:0 0 auto}
+  .way b{display:block;font-family:'Almarai';font-size:.95rem}
+  .way span{font-size:.82rem;color:rgba(18,33,31,.6)}
+  .hours{display:grid;gap:10px;margin-top:18px}
+  .hours div{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+  .hours div:last-child{border-bottom:0;padding-bottom:0}
+  .hours span:last-child{color:rgba(18,33,31,.66)}
+  .closed{color:#a3412f}
+
+
+  .inside{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .inside figure{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
+  .inside img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s ease}
+  .inside figure:hover img{transform:scale(1.04)}
+  @media (max-width:860px){.inside{grid-template-columns:1fr}}
+  .faq{max-width:800px}
+  details{border-bottom:1px solid var(--line);padding:16px 0}
+  details summary{cursor:pointer;list-style:none;font-family:'Almarai';font-weight:700;font-size:.98rem;
+    display:flex;justify-content:space-between;gap:14px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--accent);font-size:1.25rem}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:10px;color:rgba(18,33,31,.7);font-size:.92rem}
+
+  .contact{background:var(--petrol);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-block:clamp(48px,6vw,80px);align-items:center}
+  .contact h2{font-size:clamp(1.5rem,2.9vw,2.2rem);color:#fff}
+  .contact p{color:rgba(255,255,255,.76);margin-top:12px}
+  .contact .rows{display:grid;gap:14px;margin-top:24px}
+  .contact .row{display:flex;gap:12px;font-size:.9rem;color:rgba(255,255,255,.85)}
+  .contact .row b{color:#9fd6c9;font-weight:700;min-width:78px;flex:0 0 auto;font-family:'Almarai'}
+  .contact .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .btn-white{background:#fff;color:var(--petrol)}
+  .btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+  footer{background:var(--petrol-2);color:rgba(255,255,255,.55);font-size:.8rem;padding-block:24px}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  .float-wa{position:fixed;inset-inline-start:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;
+    background:#1f7a4d;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(9,58,64,.6)}
+  .float-wa:hover{transform:scale(1.05)}
+
+  html.js .reveal{opacity:0;transform:translateY(16px)}
+  .reveal{transition:opacity .75s ease,transform .75s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:980px){
+    .menu{display:none}.burger{display:block}
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .hero-media img{aspect-ratio:4/3}
+    .hero-card{position:static;margin-top:14px;max-width:none}
+    .strip .wrap{grid-template-columns:1fr 1fr}
+    .strip div:nth-child(3){border-inline-start:0}
+    .strip div{border-top:1px solid rgba(255,255,255,.14)}
+    .strip div:nth-child(1),.strip div:nth-child(2){border-top:0}
+    .specs{grid-template-columns:1fr 1fr}
+    .why-grid{grid-template-columns:1fr;gap:28px}
+    .why-media{order:-1}
+    .why-media img{aspect-ratio:16/10}
+    .book-grid{grid-template-columns:1fr}
+    .contact .wrap{grid-template-columns:1fr}
+    .nav-act .btn span{display:none}
+  }
+  @media (max-width:600px){
+    .specs{grid-template-columns:1fr}
+    .brand span{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-ico">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 5v14M5 12h14"/></svg>
+      </span>
+      <span>
+        <b>مجمع د. أحمد ابانمي الطبي</b>
+        <span>الرياض · حي النزهة · مخرج ٩</span>
+      </span>
+    </a>
+    <nav class="menu">
+      <a href="#specs">التخصصات</a>
+      <a href="#why">ليش ابانمي</a>
+      <a href="#book">الحجز</a>
+      <a href="#faq">أسئلة</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="nav-act">
+      <a class="btn btn-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد في مجمع د. أحمد ابانمي الطبي" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
+        <span>احجز موعد</span>
+      </a>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#specs">التخصصات</a>
+    <a href="#why">ليش ابانمي</a>
+    <a href="#book">الحجز</a>
+    <a href="#faq">أسئلة</a>
+    <a href="#contact">تواصل</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">حي النزهة · مخرج ٩ · بجوار النخيل مول</span>
+        <h1>تخصصاتك الطبية في مكان واحد</h1>
+        <p class="lead">
+          عيون وأسنان وجلدية وتجميل وليزر وأنف وأذن وحنجرة وأطفال وباطنة وطب عام وطوارئ ومختبر.
+          تحجز موعدك على واتساب وتعرف الطبيب والوقت قبل ما تطلع من البيت.
+        </p>
+        <div class="hero-act">
+          <a class="btn btn-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد. التخصص: " target="_blank" rel="noopener">احجز على واتساب</a>
+          <a class="btn btn-line" href="tel:+966112696060">اتصل بالمجمع</a>
+        </div>
+        <div class="hero-note">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> مواعيد من ١ ظهرًا</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> مختبر داخل المجمع</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> طوارئ وطب عام</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="8-c-hero.jpg" alt="استقبال مجمع الدكتور أحمد ابانمي الطبي">
+        <div class="hero-card">
+          <b>محتاج موعد قريب؟</b>
+          <span>ابعت التخصص على واتساب ونرد عليك بأقرب وقت متاح.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><b>٩ تخصصات</b><span>تحت سقف واحد</span></div>
+      <div><b>مختبر</b><span>تحاليل داخل المجمع</span></div>
+      <div><b>طوارئ</b><span>حالات عامة أثناء العمل</span></div>
+      <div><b>١ ظ – ٩ م</b><span>السبت إلى الخميس</span></div>
+    </div>
+  </div>
+
+  <section id="specs">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="tag">التخصصات</span>
+        <h2>أي تخصص تحتاجه، ابدأ من هنا</h2>
+        <p>اختر التخصص واضغط للحجز على واتساب، والرسالة تكون جاهزة وفيها اسم التخصص.</p>
+      </div>
+      <div class="specs">
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم العيون" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <h3>العيون</h3>
+          <p>فحص النظر، قياس الضغط، ومتابعة مشاكل العين.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الأسنان" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c3 0 5 2 5 5 0 2-1 3-1 5 0 3-1 8-2 8s-1-4-2-4-1 4-2 4-2-5-2-8c0-2-1-3-1-5 0-3 2-5 5-5z"/></svg></span>
+          <h3>الأسنان</h3>
+          <p>فحص وتنظيف وحشوات وتجميل الأسنان.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الجلدية والتجميل" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M8 14c1.5-2 6.5-2 8 0"/><circle cx="9" cy="9.5" r=".8" fill="currentColor"/><circle cx="15" cy="9.5" r=".8" fill="currentColor"/></svg></span>
+          <h3>الجلدية والتجميل</h3>
+          <p>مشاكل البشرة والشعر، وجلسات التجميل غير الجراحية.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز جلسة ليزر" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
+          <h3>الليزر وإزالة الشعر</h3>
+          <p>جلسات ليزر وإزالة الشعر بالليزر على أجهزة المجمع.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الأنف والأذن والحنجرة" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 4c0 4-3 5-3 9a5 5 0 0 0 10 0c0-2-1-3-1-5"/><path d="M15 4c2 0 3 1 3 3"/></svg></span>
+          <h3>أنف وأذن وحنجرة</h3>
+          <p>الجيوب والحساسية واللوز والأذن ومشاكل الصوت.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الأطفال" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg></span>
+          <h3>الأطفال</h3>
+          <p>فحص ومتابعة نمو الطفل والتطعيمات ومراجعات الحرارة.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الباطنة" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h4l2-5 3 10 2-5h7"/></svg></span>
+          <h3>الباطنة والسكري</h3>
+          <p>متابعة الضغط والسكري والدهون وفحوصات دورية.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في الطب العام والطوارئ" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5v14M5 12h14"/></svg></span>
+          <h3>الطب العام والطوارئ</h3>
+          <p>الحالات العامة والالتهابات والإصابات البسيطة.</p>
+        </a>
+        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز تحاليل في المختبر" target="_blank" rel="noopener">
+          <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6M10 3v7l-4 8a2 2 0 0 0 2 3h8a2 2 0 0 0 2-3l-4-8V3"/><path d="M7 15h10"/></svg></span>
+          <h3>المختبر</h3>
+          <p>تحاليل الدم والوظائف والفحوصات المطلوبة من الطبيب.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="why-grid">
+        <div>
+          <div class="head reveal">
+            <span class="tag">ليش ابانمي</span>
+            <h2>مجمع واحد، ومشوار واحد</h2>
+            <p>بدل ما تروح لعيادة هنا وعيادة هناك، كل التخصصات في نفس المكان، والمختبر معاهم.</p>
+          </div>
+          <div class="why-list">
+            <div class="why-item reveal">
+              <span class="n">١</span>
+              <div><b>تخصصات متكاملة</b><span>عيون وأسنان وجلدية وليزر وأنف وأذن وحنجرة وأطفال وباطنة وطب عام.</span></div>
+            </div>
+            <div class="why-item reveal">
+              <span class="n">٢</span>
+              <div><b>مختبر داخل المجمع</b><span>تسوي التحاليل في نفس المكان بدل ما تتنقل.</span></div>
+            </div>
+            <div class="why-item reveal">
+              <span class="n">٣</span>
+              <div><b>مواعيد بالواتساب</b><span>تحجز وترسل استفسارك قبل ما تطلع، ونرد عليك بأقرب وقت.</span></div>
+            </div>
+            <div class="why-item reveal">
+              <span class="n">٤</span>
+              <div><b>موقع سهل الوصول</b><span>حي النزهة، طريق الإمام سعود بن عبدالعزيز، مخرج ٩، بجوار النخيل مول.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="why-media reveal">
+          <img src="10-c-dental.jpg" alt="غرفة علاج داخل المجمع">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="inside">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="tag">من داخل المجمع</span>
+        <h2>بيئة مرتبة من الاستقبال لغرفة الجلسة</h2>
+        <p>الاستقبال وغرف الفحص مجهزة، ونظافة المكان جزء من الشغل مو زيادة عليه.</p>
+      </div>
+      <div class="inside">
+        <figure class="reveal"><img src="8-c-hero.jpg" alt="استقبال المجمع"></figure>
+        <figure class="reveal"><img src="10-c-dental.jpg" alt="غرفة العلاج في المجمع"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="tag">الحجز</span>
+        <h2>احجز بطريقتك</h2>
+        <p>الواتساب أسرع شي: ابعت التخصص والوقت اللي يناسبك ونرد عليك بالتأكيد.</p>
+      </div>
+      <div class="book-grid">
+        <div class="card reveal">
+          <h3>طرق الحجز</h3>
+          <p>اختار اللي يريحك، وكلها توصل لنفس الاستقبال.</p>
+          <div class="ways">
+            <a class="way" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد. التخصص: %0Aالوقت المناسب:" target="_blank" rel="noopener">
+              <span class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg></span>
+              <span><b>واتساب</b><span>٠٥٠ ٥٣٠ ١٠٣١</span></span>
+            </a>
+            <a class="way" href="tel:+966505301031">
+              <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+              <span><b>جوال الحجز</b><span>٠٥٠ ٥٣٠ ١٠٣١</span></span>
+            </a>
+            <a class="way" href="tel:+966112696060">
+              <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+              <span><b>هاتف المجمع</b><span>٠١١ ٢٦٩ ٦٠٦٠</span></span>
+            </a>
+            <a class="way" href="mailto:dr.abanomy.center@gmail.com">
+              <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <span><b>الإيميل</b><span>dr.abanomy.center@gmail.com</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="card reveal">
+          <h3>أوقات العمل</h3>
+          <p>المواعيد تبدأ من الواحدة ظهرًا، والجمعة إجازة.</p>
+          <div class="hours">
+            <div><span>السبت</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
+            <div><span>الأحد</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
+            <div><span>الاثنين</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
+            <div><span>الثلاثاء</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
+            <div><span>الأربعاء</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
+            <div><span>الخميس</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
+            <div><span>الجمعة</span><span class="closed">مغلق</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap faq">
+      <div class="head reveal">
+        <span class="tag">أسئلة</span>
+        <h2>قبل ما تحجز</h2>
+      </div>
+      <div class="reveal">
+        <details open>
+          <summary>كيف أحجز موعد؟</summary>
+          <p>أسرع طريقة ترسل على واتساب ٠٥٠ ٥٣٠ ١٠٣١ وتكتب التخصص والوقت اللي يناسبك، أو تتصل على ٠١١ ٢٦٩ ٦٠٦٠.</p>
+        </details>
+        <details>
+          <summary>هل المجمع فيه مختبر وتحاليل؟</summary>
+          <p>نعم، فيه مختبر داخل المجمع، وتقدر تسوي التحاليل المطلوبة من الطبيب في نفس الزيارة.</p>
+        </details>
+        <details>
+          <summary>ما هي أوقات العمل؟</summary>
+          <p>من السبت إلى الخميس، من ١:٠٠ ظهرًا إلى ٩:٠٠ مساءً. الجمعة مغلق.</p>
+        </details>
+        <details>
+          <summary>وين موقع المجمع بالضبط؟</summary>
+          <p>الرياض، حي النزهة، طريق الإمام سعود بن عبدالعزيز، مخرج ٩، بجوار النخيل مول.</p>
+        </details>
+        <details>
+          <summary>هل فيه قسم للطوارئ؟</summary>
+          <p>فيه طب عام وطوارئ للحالات العامة والإصابات البسيطة أثناء أوقات العمل. للحالات الطارئة الخطيرة اتصل على ٩٩٧.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <span class="tag" style="background:rgba(255,255,255,.12);color:#9fd6c9">تواصل</span>
+        <h2>تحتاج موعد أو عندك سؤال؟</h2>
+        <p>ابعت لنا على واتساب، أو اتصل على المجمع. الاستقبال يرد على الاستفسارات في أوقات العمل.</p>
+        <div class="acts">
+          <a class="btn btn-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد" target="_blank" rel="noopener">واتساب الحجز</a>
+          <a class="btn btn-ghost" href="https://maps.google.com/?q=%D9%85%D8%AC%D9%85%D8%B9+%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1+%D8%A7%D8%AD%D9%85%D8%AF+%D8%A7%D8%A8%D8%A7%D9%86%D9%85%D9%8A+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener">الموقع على الخريطة</a>
+        </div>
+      </div>
+      <div class="rows">
+        <div class="row"><b>العنوان</b><span>الرياض — حي النزهة — طريق الإمام سعود بن عبدالعزيز — مخرج ٩ — بجوار النخيل مول</span></div>
+        <div class="row"><b>واتساب</b><span><a href="tel:+966505301031">٠٥٠ ٥٣٠ ١٠٣١</a></span></div>
+        <div class="row"><b>الهاتف</b><span><a href="tel:+966112696060">٠١١ ٢٦٩ ٦٠٦٠</a></span></div>
+        <div class="row"><b>الإيميل</b><span><a href="mailto:dr.abanomy.center@gmail.com">dr.abanomy.center@gmail.com</a></span></div>
+        <div class="row"><b>المواعيد</b><span>السبت – الخميس: ١:٠٠ م – ٩:٠٠ م · الجمعة مغلق</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> مجمع الدكتور أحمد ابانمي الطبي — الرياض</span>
+    <span>حي النزهة · مخرج ٩ · بجوار النخيل مول</span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
+</a>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var burger = document.getElementById('burger'), drawer = document.getElementById('drawer');
+  burger.addEventListener('click', function(){
+    var open = drawer.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ drawer.classList.remove('open'); }); });
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.08});
+    items.forEach(function(el){ io.observe(el); });
+  }
+  setTimeout(function(){ items.forEach(function(el){ el.classList.add('in'); }); }, 1200);
+</script>
+</body>
+</html>
