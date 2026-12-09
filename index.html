@@ -78,7 +78,7 @@
   .hero-card span{font-size:.8rem;color:rgba(18,33,31,.6);line-height:1.6}
 
   .strip{background:var(--petrol);color:#fff}
-  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+  .strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
   .strip div{padding:22px;border-inline-start:1px solid rgba(255,255,255,.14)}
   .strip div:first-child{border-inline-start:0}
   .strip b{display:block;font-family:'Almarai';font-size:1rem;margin-bottom:2px}
@@ -129,7 +129,7 @@
   .inside figure{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
   .inside img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s ease}
   .inside figure:hover img{transform:scale(1.04)}
-  @media (max-width:860px){.inside{grid-template-columns:1fr}}
+  @media (max-width:860px){.inside{grid-template-columns:1fr 1fr}.inside figure:first-child{grid-column:span 2}}
   .faq{max-width:800px}
   details{border-bottom:1px solid var(--line);padding:16px 0}
   details summary{cursor:pointer;list-style:none;font-family:'Almarai';font-weight:700;font-size:.98rem;
@@ -183,9 +183,15 @@
     .specs{grid-template-columns:1fr}
     .brand span{display:none}
   }
+
+  .unofficial-note{background:#7a1f1a;color:#fff;text-align:center;font-weight:700;
+    font-size:.92rem;line-height:1.7;padding:11px 18px;border-bottom:2px solid #4a1210;position:relative;z-index:70}
+  .unofficial-note b{font-weight:800}
 </style>
 </head>
 <body>
+<div class="unofficial-note" role="note">هذا نموذج تصميم غير رسمي أُعد لعرض فكرة الموقع ولا يتبع المؤسسة ولا يمثلها.</div>
+
 
 <header>
   <div class="wrap nav">
@@ -206,7 +212,7 @@
       <a href="#contact">تواصل</a>
     </nav>
     <div class="nav-act">
-      <a class="btn btn-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد في مجمع د. أحمد ابانمي الطبي" target="_blank" rel="noopener">
+      <a class="btn btn-wa" href="#" onclick="return false">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
         <span>احجز موعد</span>
       </a>
@@ -229,25 +235,16 @@
         <span class="tag">حي النزهة · مخرج ٩ · بجوار النخيل مول</span>
         <h1>تخصصاتك الطبية في مكان واحد</h1>
         <p class="lead">
-          عيون وأسنان وجلدية وتجميل وليزر وأنف وأذن وحنجرة وأطفال وباطنة وطب عام وطوارئ ومختبر.
-          تحجز موعدك على واتساب وتعرف الطبيب والوقت قبل ما تطلع من البيت.
+          عيون وأسنان وجلدية وتجميل وليزر وأنف وأذن وحنجرة وأطفال وباطنة وطب عام ومختبر.
+          صفحة واحدة تجمع التخصصات بدل ما تتنقل بين العيادات.
         </p>
         <div class="hero-act">
-          <a class="btn btn-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد. التخصص: " target="_blank" rel="noopener">احجز على واتساب</a>
-          <a class="btn btn-line" href="tel:+966112696060">اتصل بالمجمع</a>
-        </div>
-        <div class="hero-note">
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> مواعيد من ١ ظهرًا</span>
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> مختبر داخل المجمع</span>
-          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> طوارئ وطب عام</span>
+          <a class="btn btn-wa" href="#" onclick="return false">احجز على واتساب</a>
+          <a class="btn btn-line" href="#" onclick="return false">اتصل بالمجمع</a>
         </div>
       </div>
       <div class="hero-media">
         <img src="8-c-hero.jpg" alt="استقبال مجمع الدكتور أحمد ابانمي الطبي">
-        <div class="hero-card">
-          <b>محتاج موعد قريب؟</b>
-          <span>ابعت التخصص على واتساب ونرد عليك بأقرب وقت متاح.</span>
-        </div>
       </div>
     </div>
   </section>
@@ -256,8 +253,6 @@
     <div class="wrap">
       <div><b>٩ تخصصات</b><span>تحت سقف واحد</span></div>
       <div><b>مختبر</b><span>تحاليل داخل المجمع</span></div>
-      <div><b>طوارئ</b><span>حالات عامة أثناء العمل</span></div>
-      <div><b>١ ظ – ٩ م</b><span>السبت إلى الخميس</span></div>
     </div>
   </div>
 
@@ -269,47 +264,47 @@
         <p>اختر التخصص واضغط للحجز على واتساب، والرسالة تكون جاهزة وفيها اسم التخصص.</p>
       </div>
       <div class="specs">
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم العيون" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/></svg></span>
           <h3>العيون</h3>
           <p>فحص النظر، قياس الضغط، ومتابعة مشاكل العين.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الأسنان" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3c3 0 5 2 5 5 0 2-1 3-1 5 0 3-1 8-2 8s-1-4-2-4-1 4-2 4-2-5-2-8c0-2-1-3-1-5 0-3 2-5 5-5z"/></svg></span>
           <h3>الأسنان</h3>
           <p>فحص وتنظيف وحشوات وتجميل الأسنان.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الجلدية والتجميل" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M8 14c1.5-2 6.5-2 8 0"/><circle cx="9" cy="9.5" r=".8" fill="currentColor"/><circle cx="15" cy="9.5" r=".8" fill="currentColor"/></svg></span>
           <h3>الجلدية والتجميل</h3>
           <p>مشاكل البشرة والشعر، وجلسات التجميل غير الجراحية.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز جلسة ليزر" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
           <h3>الليزر وإزالة الشعر</h3>
           <p>جلسات ليزر وإزالة الشعر بالليزر على أجهزة المجمع.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الأنف والأذن والحنجرة" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 4c0 4-3 5-3 9a5 5 0 0 0 10 0c0-2-1-3-1-5"/><path d="M15 4c2 0 3 1 3 3"/></svg></span>
           <h3>أنف وأذن وحنجرة</h3>
           <p>الجيوب والحساسية واللوز والأذن ومشاكل الصوت.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الأطفال" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg></span>
           <h3>الأطفال</h3>
           <p>فحص ومتابعة نمو الطفل والتطعيمات ومراجعات الحرارة.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في قسم الباطنة" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 12h4l2-5 3 10 2-5h7"/></svg></span>
           <h3>الباطنة والسكري</h3>
           <p>متابعة الضغط والسكري والدهون وفحوصات دورية.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز في الطب العام والطوارئ" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 5v14M5 12h14"/></svg></span>
-          <h3>الطب العام والطوارئ</h3>
-          <p>الحالات العامة والالتهابات والإصابات البسيطة.</p>
+          <h3>الطب العام</h3>
+          <p>الحالات العامة والالتهابات والفحص العام.</p>
         </a>
-        <a class="spec reveal" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز تحاليل في المختبر" target="_blank" rel="noopener">
+        <a class="spec reveal" href="#" onclick="return false">
           <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6M10 3v7l-4 8a2 2 0 0 0 2 3h8a2 2 0 0 0 2-3l-4-8V3"/><path d="M7 15h10"/></svg></span>
           <h3>المختبر</h3>
           <p>تحاليل الدم والوظائف والفحوصات المطلوبة من الطبيب.</p>
@@ -338,10 +333,6 @@
             </div>
             <div class="why-item reveal">
               <span class="n">٣</span>
-              <div><b>مواعيد بالواتساب</b><span>تحجز وترسل استفسارك قبل ما تطلع، ونرد عليك بأقرب وقت.</span></div>
-            </div>
-            <div class="why-item reveal">
-              <span class="n">٤</span>
               <div><b>موقع سهل الوصول</b><span>حي النزهة، طريق الإمام سعود بن عبدالعزيز، مخرج ٩، بجوار النخيل مول.</span></div>
             </div>
           </div>
@@ -357,63 +348,17 @@
   <section id="inside">
     <div class="wrap">
       <div class="head reveal">
-        <span class="tag">من داخل المجمع</span>
-        <h2>بيئة مرتبة من الاستقبال لغرفة الجلسة</h2>
-        <p>الاستقبال وغرف الفحص مجهزة، ونظافة المكان جزء من الشغل مو زيادة عليه.</p>
+        <span class="tag">صور توضيحية</span>
+        <h2>شكل الصفحة مع صور للمكان</h2>
+        <p>الصور هنا توضيحية للتصميم وليست صور المجمع.</p>
       </div>
       <div class="inside">
         <figure class="reveal"><img src="8-c-hero.jpg" alt="استقبال المجمع"></figure>
-        <figure class="reveal"><img src="10-c-dental.jpg" alt="غرفة العلاج في المجمع"></figure>
+        <figure class="reveal"><img src="10-c-dental.jpg" alt="غرفة علاج داخل المجمع"></figure>
       </div>
     </div>
   </section>
 
-  <section class="book" id="book">
-    <div class="wrap">
-      <div class="head reveal">
-        <span class="tag">الحجز</span>
-        <h2>احجز بطريقتك</h2>
-        <p>الواتساب أسرع شي: ابعت التخصص والوقت اللي يناسبك ونرد عليك بالتأكيد.</p>
-      </div>
-      <div class="book-grid">
-        <div class="card reveal">
-          <h3>طرق الحجز</h3>
-          <p>اختار اللي يريحك، وكلها توصل لنفس الاستقبال.</p>
-          <div class="ways">
-            <a class="way" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد. التخصص: %0Aالوقت المناسب:" target="_blank" rel="noopener">
-              <span class="ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2z"/></svg></span>
-              <span><b>واتساب</b><span>٠٥٠ ٥٣٠ ١٠٣١</span></span>
-            </a>
-            <a class="way" href="tel:+966505301031">
-              <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-              <span><b>جوال الحجز</b><span>٠٥٠ ٥٣٠ ١٠٣١</span></span>
-            </a>
-            <a class="way" href="tel:+966112696060">
-              <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-              <span><b>هاتف المجمع</b><span>٠١١ ٢٦٩ ٦٠٦٠</span></span>
-            </a>
-            <a class="way" href="mailto:dr.abanomy.center@gmail.com">
-              <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-              <span><b>الإيميل</b><span>dr.abanomy.center@gmail.com</span></span>
-            </a>
-          </div>
-        </div>
-        <div class="card reveal">
-          <h3>أوقات العمل</h3>
-          <p>المواعيد تبدأ من الواحدة ظهرًا، والجمعة إجازة.</p>
-          <div class="hours">
-            <div><span>السبت</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
-            <div><span>الأحد</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
-            <div><span>الاثنين</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
-            <div><span>الثلاثاء</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
-            <div><span>الأربعاء</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
-            <div><span>الخميس</span><span>١:٠٠ م – ٩:٠٠ م</span></div>
-            <div><span>الجمعة</span><span class="closed">مغلق</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <section id="faq">
     <div class="wrap faq">
@@ -422,25 +367,13 @@
         <h2>قبل ما تحجز</h2>
       </div>
       <div class="reveal">
-        <details open>
-          <summary>كيف أحجز موعد؟</summary>
-          <p>أسرع طريقة ترسل على واتساب ٠٥٠ ٥٣٠ ١٠٣١ وتكتب التخصص والوقت اللي يناسبك، أو تتصل على ٠١١ ٢٦٩ ٦٠٦٠.</p>
-        </details>
         <details>
           <summary>هل المجمع فيه مختبر وتحاليل؟</summary>
           <p>نعم، فيه مختبر داخل المجمع، وتقدر تسوي التحاليل المطلوبة من الطبيب في نفس الزيارة.</p>
         </details>
         <details>
-          <summary>ما هي أوقات العمل؟</summary>
-          <p>من السبت إلى الخميس، من ١:٠٠ ظهرًا إلى ٩:٠٠ مساءً. الجمعة مغلق.</p>
-        </details>
-        <details>
           <summary>وين موقع المجمع بالضبط؟</summary>
           <p>الرياض، حي النزهة، طريق الإمام سعود بن عبدالعزيز، مخرج ٩، بجوار النخيل مول.</p>
-        </details>
-        <details>
-          <summary>هل فيه قسم للطوارئ؟</summary>
-          <p>فيه طب عام وطوارئ للحالات العامة والإصابات البسيطة أثناء أوقات العمل. للحالات الطارئة الخطيرة اتصل على ٩٩٧.</p>
         </details>
       </div>
     </div>
@@ -451,18 +384,17 @@
       <div>
         <span class="tag" style="background:rgba(255,255,255,.12);color:#9fd6c9">تواصل</span>
         <h2>تحتاج موعد أو عندك سؤال؟</h2>
-        <p>ابعت لنا على واتساب، أو اتصل على المجمع. الاستقبال يرد على الاستفسارات في أوقات العمل.</p>
+        <p>هذا نموذج لعرض شكل الصفحة وتقسيم معلومات التواصل.</p>
         <div class="acts">
-          <a class="btn btn-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد" target="_blank" rel="noopener">واتساب الحجز</a>
-          <a class="btn btn-ghost" href="https://maps.google.com/?q=%D9%85%D8%AC%D9%85%D8%B9+%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1+%D8%A7%D8%AD%D9%85%D8%AF+%D8%A7%D8%A8%D8%A7%D9%86%D9%85%D9%8A+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A+%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6" target="_blank" rel="noopener">الموقع على الخريطة</a>
+          <a class="btn btn-wa" href="#" onclick="return false">واتساب الحجز</a>
+          <a class="btn btn-ghost" href="#" onclick="return false">الموقع على الخريطة</a>
         </div>
       </div>
       <div class="rows">
         <div class="row"><b>العنوان</b><span>الرياض — حي النزهة — طريق الإمام سعود بن عبدالعزيز — مخرج ٩ — بجوار النخيل مول</span></div>
-        <div class="row"><b>واتساب</b><span><a href="tel:+966505301031">٠٥٠ ٥٣٠ ١٠٣١</a></span></div>
-        <div class="row"><b>الهاتف</b><span><a href="tel:+966112696060">٠١١ ٢٦٩ ٦٠٦٠</a></span></div>
-        <div class="row"><b>الإيميل</b><span><a href="mailto:dr.abanomy.center@gmail.com">dr.abanomy.center@gmail.com</a></span></div>
-        <div class="row"><b>المواعيد</b><span>السبت – الخميس: ١:٠٠ م – ٩:٠٠ م · الجمعة مغلق</span></div>
+        <div class="row"><b>واتساب</b><span><a href="#" onclick="return false">٠٥٠ ٥٣٠ ١٠٣١</a></span></div>
+        <div class="row"><b>الهاتف</b><span><a href="#" onclick="return false">٠١١ ٢٦٩ ٦٠٦٠</a></span></div>
+        <div class="row"><b>الإيميل</b><span><a href="#" onclick="return false">dr.abanomy.center@gmail.com</a></span></div>
       </div>
     </div>
   </section>
@@ -475,7 +407,7 @@
   </div>
 </footer>
 
-<a class="float-wa" href="https://wa.me/966505301031?text=السلام عليكم، أبغى أحجز موعد" target="_blank" rel="noopener" aria-label="واتساب">
+<a class="float-wa" href="#" onclick="return false" aria-label="واتساب">
   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
 </a>
 
